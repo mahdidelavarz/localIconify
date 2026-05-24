@@ -36,7 +36,7 @@ A powerful React application for browsing, searching, and generating React compo
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/iconify-browser.git
+git clone https://github.com/mahdidelavarz/iconify-browser.git
 cd iconify-browser
 ```
 
